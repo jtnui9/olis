@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Reviews</title>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="border-b">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="logo.png" alt="Logo" class="h-12">
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8 text-sm text-gray-700">
+                    <a href="./index.html" class="hover:text-amber-600">О компании</a>
+                    <a href="./index2.html" class="hover:text-amber-600">Объекты</a>
+                    <a href="./index3.html" class="hover:text-amber-600">Пресс-центр</a>
+                    <a href="./index4.html" class="hover:text-amber-600">Видео</a>
+                    <a href="#" class="hover:text-amber-600">Контакты</a>
+                </nav>
+
+                <!-- Right -->
+                <div class="flex items-center space-x-5">
+
+                    <button>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5"
+                            fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M21 21l-5.2-5.2m2.2-5.3a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+
+                    <select class="border rounded px-2 py-1 text-sm">
+                        <option>RU</option>
+                        <option>EN</option>
+                    </select>
+
+                    <div class="hidden md:block text-right">
+                        <p class="text-xs text-gray-400">Наши номера</p>
+                        <p class="font-semibold">+38 (067) 822-85-58</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="py-8">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <p class="text-sm text-gray-400 text-center">
+                Главная / Отзывы
+            </p>
+
+            <h1 class="text-5xl font-bold text-center mt-3">
+                ОТЗЫВЫ
+            </h1>
+
+        </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Video Card -->
+                <div class="bg-white shadow-sm hover:shadow-lg transition">
+
+                    <div class="relative group overflow-hidden">
+
+                        <img
+                            src="review1.jpg"
+                            class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+                        >
+
+                        <div
+                            class="absolute inset-0 flex items-center justify-center">
+
+                            <div
+                                class="w-20 h-20 bg-amber-500 rounded-full flex items-center justify-center shadow-lg">
+
+                                <svg
+                                    class="w-8 h-8 text-white ml-1"
+                                    fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path d="M6 4l10 6-10 6V4z"/>
+                                </svg>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS запустила комплекс по очистке
+                            зерна на базе сепаратора ЛУЧ ЗСО-200 в
+                            крестьянском хозяйстве. Представляем Вашему вниманию
+                            отзыв руководителя предприятия.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Video Card -->
+                <div class="bg-white shadow-sm hover:shadow-lg transition">
+
+                    <div class="relative group overflow-hidden">
+
+                        <img
+                            src="review2.jpg"
+                            class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+                        >
+
+                        <div class="absolute inset-0 flex items-center justify-center">
+
+                            <div
+                                class="w-20 h-20 bg-amber-500 rounded-full flex items-center justify-center">
+
+                                <svg
+                                    class="w-8 h-8 text-white ml-1"
+                                    fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path d="M6 4l10 6-10 6V4z"/>
+                                </svg>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS успешно запустила
+                            комплекс по очистке зерна высокой производительности.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Certificate Card -->
+                <div class="bg-gray-50 flex flex-col md:flex-row overflow-hidden shadow-sm hover:shadow-lg transition">
+
+                    <img
+                        src="certificate.jpg"
+                        class="md:w-48 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS успешно выполнила поставку
+                            оборудования. Представляем письменный отзыв
+                            руководителя предприятия.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Certificate Card -->
+                <div class="bg-gray-50 flex flex-col md:flex-row overflow-hidden shadow-sm hover:shadow-lg transition">
+
+                    <img
+                        src="certificate.jpg"
+                        class="md:w-48 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            Компания OLIS благодарит предприятие за сотрудничество
+                            и предоставляет письменный отзыв клиента.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Video Card -->
+                <div class="bg-white shadow-sm hover:shadow-lg transition">
+
+                    <div class="relative group overflow-hidden">
+
+                        <img
+                            src="review1.jpg"
+                            class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+                        >
+
+                        <div
+                            class="absolute inset-0 flex items-center justify-center">
+
+                            <div
+                                class="w-20 h-20 bg-amber-500 rounded-full flex items-center justify-center shadow-lg">
+
+                                <svg
+                                    class="w-8 h-8 text-white ml-1"
+                                    fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path d="M6 4l10 6-10 6V4z"/>
+                                </svg>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS запустила комплекс по очистке
+                            зерна на базе сепаратора ЛУЧ ЗСО-200 в
+                            крестьянском хозяйстве. Представляем Вашему вниманию
+                            отзыв руководителя предприятия.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Video Card -->
+                <div class="bg-white shadow-sm hover:shadow-lg transition">
+
+                    <div class="relative group overflow-hidden">
+
+                        <img
+                            src="review2.jpg"
+                            class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+                        >
+
+                        <div class="absolute inset-0 flex items-center justify-center">
+
+                            <div
+                                class="w-20 h-20 bg-amber-500 rounded-full flex items-center justify-center">
+
+                                <svg
+                                    class="w-8 h-8 text-white ml-1"
+                                    fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path d="M6 4l10 6-10 6V4z"/>
+                                </svg>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS успешно запустила
+                            комплекс по очистке зерна высокой производительности.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Certificate Card -->
+                <div class="bg-gray-50 flex flex-col md:flex-row overflow-hidden shadow-sm hover:shadow-lg transition">
+
+                    <img
+                        src="certificate.jpg"
+                        class="md:w-48 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            В 2020 году компания OLIS успешно выполнила поставку
+                            оборудования. Представляем письменный отзыв
+                            руководителя предприятия.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Certificate Card -->
+                <div class="bg-gray-50 flex flex-col md:flex-row overflow-hidden shadow-sm hover:shadow-lg transition">
+
+                    <img
+                        src="certificate.jpg"
+                        class="md:w-48 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="font-bold text-2xl mb-4">
+                            ООО "Прометей-Сервис"
+                        </h3>
+
+                        <p class="text-gray-600 leading-7">
+                            Компания OLIS благодарит предприятие за сотрудничество
+                            и предоставляет письменный отзыв клиента.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        
+        
+        
+
+    </section>
+
+    <footer class="bg-[#f5f5f5] border-t">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+
+            <!-- Logo -->
+            <div>
+                <img src="logo.png" alt="OLIS" class="h-14 mb-6">
+
+                <p class="text-xs text-gray-500 leading-6">
+                    © 2021 ООО «ОЛИС».<br>
+                    Все права защищены.
+                </p>
+
+                <a href="#" class="text-xs text-orange-500 mt-3 inline-block hover:underline">
+                    Карта сайта
+                </a>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="lg:col-span-1">
+                <h4 class="font-semibold mb-5">
+                    Подпишись на рассылку
+                </h4>
+
+                <form class="flex">
+                    <input
+                        type="email"
+                        placeholder="E-mail"
+                        class="flex-1 border border-gray-300 px-3 h-10 text-sm outline-none focus:border-orange-400">
+
+                    <button
+                        class="w-12 bg-orange-400 hover:bg-orange-500 text-white flex items-center justify-center">
+                        ✈
+                    </button>
+                </form>
+            </div>
+
+            <!-- Company -->
+            <div>
+                <h4 class="font-semibold mb-5">
+                    Наша компания
+                </h4>
+
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li><a href="#" class="hover:text-orange-500">Как мы работаем</a></li>
+                    <li><a href="#" class="hover:text-orange-500">Отзывы о компании</a></li>
+                    <li><a href="#" class="hover:text-orange-500">Новинки компании</a></li>
+                </ul>
+            </div>
+
+            <!-- Press -->
+            <div>
+                <h4 class="font-semibold mb-5">
+                    Пресс-центр
+                </h4>
+
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li><a href="#" class="hover:text-orange-500">Новости</a></li>
+                    <li><a href="#" class="hover:text-orange-500">Статьи</a></li>
+                    <li><a href="#" class="hover:text-orange-500">Выставки</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacts -->
+            <div>
+                <h4 class="font-semibold mb-5">
+                    Контакты
+                </h4>
+
+                <div class="space-y-4 text-sm">
+
+                    <div>
+                        <p class="font-medium">Телефон</p>
+                        <a href="#" class="text-gray-600 hover:text-orange-500">
+                            +38 (067) 822-85-58
+                        </a>
+                    </div>
+
+                    <div>
+                        <p class="font-medium">Звонок из СНГ</p>
+                        <a href="#" class="text-gray-600 hover:text-orange-500">
+                            +7 (471) 269-93-74
+                        </a>
+                    </div>
+
+                    <div>
+                        <p class="font-medium">E-mail</p>
+                        <a href="#" class="text-gray-600 hover:text-orange-500">
+                            olis@ukr.net
+                        </a>
+                    </div>
+
+                    <div>
+                        <p class="font-medium">Время работы</p>
+                        <p class="text-gray-600">
+                            8:00 - 17:00
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Social -->
+                <div class="flex gap-3 mt-6">
+
+                    <a href="#" class="w-8 h-8 rounded-full bg-orange-400 text-white flex items-center justify-center hover:bg-orange-500">
+                        in
+                    </a>
+
+                    <a href="#" class="w-8 h-8 rounded-full bg-orange-400 text-white flex items-center justify-center hover:bg-orange-500">
+                        f
+                    </a>
+
+                    <a href="#" class="w-8 h-8 rounded-full bg-orange-400 text-white flex items-center justify-center hover:bg-orange-500">
+                        ▶
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
